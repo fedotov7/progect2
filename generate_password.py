@@ -1,5 +1,6 @@
 import random
 import string
+-*- coding: utf-8 -*-
 
 def generate_password(length=12):
     characters = string.ascii_letters + string.digits + string.punctuation
@@ -8,11 +9,11 @@ def generate_password(length=12):
 
 if __name__ == "__main__":
     try:
-        password_length = int(input("Введите желаемую длину пароля (например, 15): "))
+        password_length = int(input("Р’РІРµРґРёС‚Рµ Р¶РµР»Р°РµРјСѓСЋ РґР»РёРЅСѓ РїР°СЂРѕР»СЏ (РЅР°РїСЂРёРјРµСЂ, 15): "))
         if password_length <= 0:
-            print("Длина пароля должна быть положительным числом.")
+            print("Р”Р»РёРЅР° РїР°СЂРѕР»СЏ РґРѕР»Р¶РЅР° Р±С‹С‚СЊ РїРѕР»РѕР¶РёС‚РµР»СЊРЅС‹Рј С‡РёСЃР»РѕРј.")
         else:
             new_password = generate_password(password_length)
-            print(f"Ваш сгенерированный пароль: {new_password}")
+            print(f"Р’Р°С€ СЃРіРµРЅРµСЂРёСЂРѕРІР°РЅРЅС‹Р№ РїР°СЂРѕР»СЊ: {new_password}")
     except ValueError:
-        print("Пожалуйста, введите корректное число для длины пароля.")
+        print("РџРѕР¶Р°Р»СѓР№СЃС‚Р°, РІРІРµРґРёС‚Рµ РєРѕСЂСЂРµРєС‚РЅРѕРµ С‡РёСЃР»Рѕ РґР»СЏ РґР»РёРЅС‹ РїР°СЂРѕР»СЏ.")
